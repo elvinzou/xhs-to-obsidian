@@ -73,13 +73,13 @@ After running the scripts, your vault will look like this:
 ```
 MyKnowledgeBase/
 └── 小红书笔记/
-    ├── 苹果发布 iOS 26.md
-    ├── AirPods 固件更新.md
-    ├── iPhone 17e 配置价格.md
+    ├── (样例)苹果发布 iOS 26.md
+    ├── (样例)AirPods 固件更新.md
+    ├── (样例)iPhone 17e 配置价格.md
     └── ...（400+ notes）
 ```
 
-Each note contains / 每篇笔记包含：
+Each note contains / 每篇笔记包含：(样例)
 
 ```markdown
 ---
