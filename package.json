@@ -1,0 +1,15 @@
+{
+  "name": "xhs-to-obsidian",
+  "version": "1.0.0",
+  "description": "Back up your Xiaohongshu notes into an Obsidian knowledge base",
+  "main": "scripts/scrape.js",
+  "scripts": {
+    "scrape": "node scripts/scrape.js",
+    "import": "node scripts/import.js"
+  },
+  "keywords": ["xiaohongshu", "obsidian", "knowledge-base", "puppeteer"],
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}
